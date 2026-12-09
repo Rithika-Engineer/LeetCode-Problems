@@ -30,6 +30,7 @@ Collection of LeetCode problem solutions implemented in Java with clear logic an
 | [0215-kth-largest-element-in-an-array](https://github.com/Rithika-Engineer/LeetCode-Problems/tree/main/0215-kth-largest-element-in-an-array/) | Medium |
 | [0217-contains-duplicate](https://github.com/Rithika-Engineer/LeetCode-Problems/tree/main/0217-contains-duplicate/) | Easy |
 | [0219-contains-duplicate-ii](https://github.com/Rithika-Engineer/LeetCode-Problems/tree/main/0219-contains-duplicate-ii/) | Easy |
+| [0268-missing-number](https://github.com/Rithika-Engineer/LeetCode-Problems/tree/main/0268-missing-number/) | Easy |
 | [0414-third-maximum-number](https://github.com/Rithika-Engineer/LeetCode-Problems/tree/main/0414-third-maximum-number/) | Easy |
 | [0416-partition-equal-subset-sum](https://github.com/Rithika-Engineer/LeetCode-Problems/tree/main/0416-partition-equal-subset-sum/) | Medium |
 | [0594-longest-harmonious-subsequence](https://github.com/Rithika-Engineer/LeetCode-Problems/tree/main/0594-longest-harmonious-subsequence/) | Easy |
@@ -49,6 +50,7 @@ Collection of LeetCode problem solutions implemented in Java with clear logic an
 | [0217-contains-duplicate](https://github.com/Rithika-Engineer/LeetCode-Problems/tree/main/0217-contains-duplicate/) | Easy |
 | [0219-contains-duplicate-ii](https://github.com/Rithika-Engineer/LeetCode-Problems/tree/main/0219-contains-duplicate-ii/) | Easy |
 | [0242-valid-anagram](https://github.com/Rithika-Engineer/LeetCode-Problems/tree/main/0242-valid-anagram/) | Easy |
+| [0268-missing-number](https://github.com/Rithika-Engineer/LeetCode-Problems/tree/main/0268-missing-number/) | Easy |
 | [0387-first-unique-character-in-a-string](https://github.com/Rithika-Engineer/LeetCode-Problems/tree/main/0387-first-unique-character-in-a-string/) | Easy |
 | [0594-longest-harmonious-subsequence](https://github.com/Rithika-Engineer/LeetCode-Problems/tree/main/0594-longest-harmonious-subsequence/) | Easy |
 | [1684-count-the-number-of-consistent-strings](https://github.com/Rithika-Engineer/LeetCode-Problems/tree/main/1684-count-the-number-of-consistent-strings/) | Easy |
@@ -102,6 +104,7 @@ Collection of LeetCode problem solutions implemented in Java with clear logic an
 | [0202-happy-number](https://github.com/Rithika-Engineer/LeetCode-Problems/tree/main/0202-happy-number/) | Easy |
 | [0231-power-of-two](https://github.com/Rithika-Engineer/LeetCode-Problems/tree/main/0231-power-of-two/) | Easy |
 | [0258-add-digits](https://github.com/Rithika-Engineer/LeetCode-Problems/tree/main/0258-add-digits/) | Easy |
+| [0268-missing-number](https://github.com/Rithika-Engineer/LeetCode-Problems/tree/main/0268-missing-number/) | Easy |
 | [0342-power-of-four](https://github.com/Rithika-Engineer/LeetCode-Problems/tree/main/0342-power-of-four/) | Easy |
 | [0628-maximum-product-of-three-numbers](https://github.com/Rithika-Engineer/LeetCode-Problems/tree/main/0628-maximum-product-of-three-numbers/) | Easy |
 | [2235-add-two-integers](https://github.com/Rithika-Engineer/LeetCode-Problems/tree/main/2235-add-two-integers/) | Easy |
@@ -157,6 +160,7 @@ Collection of LeetCode problem solutions implemented in Java with clear logic an
 | [0035-search-insert-position](https://github.com/Rithika-Engineer/LeetCode-Problems/tree/main/0035-search-insert-position/) | Easy |
 | [0069-sqrtx](https://github.com/Rithika-Engineer/LeetCode-Problems/tree/main/0069-sqrtx/) | Easy |
 | [0074-search-a-2d-matrix](https://github.com/Rithika-Engineer/LeetCode-Problems/tree/main/0074-search-a-2d-matrix/) | Medium |
+| [0268-missing-number](https://github.com/Rithika-Engineer/LeetCode-Problems/tree/main/0268-missing-number/) | Easy |
 | [0718-maximum-length-of-repeated-subarray](https://github.com/Rithika-Engineer/LeetCode-Problems/tree/main/0718-maximum-length-of-repeated-subarray/) | Medium |
 | [0852-peak-index-in-a-mountain-array](https://github.com/Rithika-Engineer/LeetCode-Problems/tree/main/0852-peak-index-in-a-mountain-array/) | Medium |
 ## Backtracking
@@ -188,6 +192,7 @@ Collection of LeetCode problem solutions implemented in Java with clear logic an
 | [0136-single-number](https://github.com/Rithika-Engineer/LeetCode-Problems/tree/main/0136-single-number/) | Easy |
 | [0190-reverse-bits](https://github.com/Rithika-Engineer/LeetCode-Problems/tree/main/0190-reverse-bits/) | Easy |
 | [0231-power-of-two](https://github.com/Rithika-Engineer/LeetCode-Problems/tree/main/0231-power-of-two/) | Easy |
+| [0268-missing-number](https://github.com/Rithika-Engineer/LeetCode-Problems/tree/main/0268-missing-number/) | Easy |
 | [0342-power-of-four](https://github.com/Rithika-Engineer/LeetCode-Problems/tree/main/0342-power-of-four/) | Easy |
 | [1684-count-the-number-of-consistent-strings](https://github.com/Rithika-Engineer/LeetCode-Problems/tree/main/1684-count-the-number-of-consistent-strings/) | Easy |
 ## Sorting
@@ -201,6 +206,7 @@ Collection of LeetCode problem solutions implemented in Java with clear logic an
 | [0215-kth-largest-element-in-an-array](https://github.com/Rithika-Engineer/LeetCode-Problems/tree/main/0215-kth-largest-element-in-an-array/) | Medium |
 | [0217-contains-duplicate](https://github.com/Rithika-Engineer/LeetCode-Problems/tree/main/0217-contains-duplicate/) | Easy |
 | [0242-valid-anagram](https://github.com/Rithika-Engineer/LeetCode-Problems/tree/main/0242-valid-anagram/) | Easy |
+| [0268-missing-number](https://github.com/Rithika-Engineer/LeetCode-Problems/tree/main/0268-missing-number/) | Easy |
 | [0414-third-maximum-number](https://github.com/Rithika-Engineer/LeetCode-Problems/tree/main/0414-third-maximum-number/) | Easy |
 | [0594-longest-harmonious-subsequence](https://github.com/Rithika-Engineer/LeetCode-Problems/tree/main/0594-longest-harmonious-subsequence/) | Easy |
 | [0628-maximum-product-of-three-numbers](https://github.com/Rithika-Engineer/LeetCode-Problems/tree/main/0628-maximum-product-of-three-numbers/) | Easy |
