@@ -25,6 +25,7 @@ Collection of LeetCode problem solutions implemented in Java with clear logic an
 | [0078-subsets](https://github.com/Rithika-Engineer/LeetCode-Problems/tree/main/0078-subsets/) | Medium |
 | [0088-merge-sorted-array](https://github.com/Rithika-Engineer/LeetCode-Problems/tree/main/0088-merge-sorted-array/) | Easy |
 | [0108-convert-sorted-array-to-binary-search-tree](https://github.com/Rithika-Engineer/LeetCode-Problems/tree/main/0108-convert-sorted-array-to-binary-search-tree/) | Easy |
+| [0121-best-time-to-buy-and-sell-stock](https://github.com/Rithika-Engineer/LeetCode-Problems/tree/main/0121-best-time-to-buy-and-sell-stock/) | Easy |
 | [0136-single-number](https://github.com/Rithika-Engineer/LeetCode-Problems/tree/main/0136-single-number/) | Easy |
 | [0169-majority-element](https://github.com/Rithika-Engineer/LeetCode-Problems/tree/main/0169-majority-element/) | Easy |
 | [0215-kth-largest-element-in-an-array](https://github.com/Rithika-Engineer/LeetCode-Problems/tree/main/0215-kth-largest-element-in-an-array/) | Medium |
@@ -276,6 +277,7 @@ Collection of LeetCode problem solutions implemented in Java with clear logic an
 | [0010-regular-expression-matching](https://github.com/Rithika-Engineer/LeetCode-Problems/tree/main/0010-regular-expression-matching/) | Hard |
 | [0022-generate-parentheses](https://github.com/Rithika-Engineer/LeetCode-Problems/tree/main/0022-generate-parentheses/) | Medium |
 | [0032-longest-valid-parentheses](https://github.com/Rithika-Engineer/LeetCode-Problems/tree/main/0032-longest-valid-parentheses/) | Hard |
+| [0121-best-time-to-buy-and-sell-stock](https://github.com/Rithika-Engineer/LeetCode-Problems/tree/main/0121-best-time-to-buy-and-sell-stock/) | Easy |
 | [0416-partition-equal-subset-sum](https://github.com/Rithika-Engineer/LeetCode-Problems/tree/main/0416-partition-equal-subset-sum/) | Medium |
 | [0718-maximum-length-of-repeated-subarray](https://github.com/Rithika-Engineer/LeetCode-Problems/tree/main/0718-maximum-length-of-repeated-subarray/) | Medium |
 | [1143-longest-common-subsequence](https://github.com/Rithika-Engineer/LeetCode-Problems/tree/main/1143-longest-common-subsequence/) | Medium |
