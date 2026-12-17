@@ -40,6 +40,7 @@ Collection of LeetCode problem solutions implemented in Java with clear logic an
 | [0643-maximum-average-subarray-i](https://github.com/Rithika-Engineer/LeetCode-Problems/tree/main/0643-maximum-average-subarray-i/) | Easy |
 | [0718-maximum-length-of-repeated-subarray](https://github.com/Rithika-Engineer/LeetCode-Problems/tree/main/0718-maximum-length-of-repeated-subarray/) | Medium |
 | [0852-peak-index-in-a-mountain-array](https://github.com/Rithika-Engineer/LeetCode-Problems/tree/main/0852-peak-index-in-a-mountain-array/) | Medium |
+| [1295-find-numbers-with-even-number-of-digits](https://github.com/Rithika-Engineer/LeetCode-Problems/tree/main/1295-find-numbers-with-even-number-of-digits/) | Easy |
 | [1684-count-the-number-of-consistent-strings](https://github.com/Rithika-Engineer/LeetCode-Problems/tree/main/1684-count-the-number-of-consistent-strings/) | Easy |
 ## Hash Table
 | Problem Name | Difficulty |
@@ -110,6 +111,7 @@ Collection of LeetCode problem solutions implemented in Java with clear logic an
 | [0268-missing-number](https://github.com/Rithika-Engineer/LeetCode-Problems/tree/main/0268-missing-number/) | Easy |
 | [0342-power-of-four](https://github.com/Rithika-Engineer/LeetCode-Problems/tree/main/0342-power-of-four/) | Easy |
 | [0628-maximum-product-of-three-numbers](https://github.com/Rithika-Engineer/LeetCode-Problems/tree/main/0628-maximum-product-of-three-numbers/) | Easy |
+| [1295-find-numbers-with-even-number-of-digits](https://github.com/Rithika-Engineer/LeetCode-Problems/tree/main/1295-find-numbers-with-even-number-of-digits/) | Easy |
 | [2235-add-two-integers](https://github.com/Rithika-Engineer/LeetCode-Problems/tree/main/2235-add-two-integers/) | Easy |
 ## Trie
 | Problem Name | Difficulty |
