@@ -81,6 +81,7 @@ Collection of LeetCode problem solutions implemented in Java with clear logic an
 | [0344-reverse-string](https://github.com/Rithika-Engineer/LeetCode-Problems/tree/main/0344-reverse-string/) | Easy |
 | [0345-reverse-vowels-of-a-string](https://github.com/Rithika-Engineer/LeetCode-Problems/tree/main/0345-reverse-vowels-of-a-string/) | Easy |
 | [0387-first-unique-character-in-a-string](https://github.com/Rithika-Engineer/LeetCode-Problems/tree/main/0387-first-unique-character-in-a-string/) | Easy |
+| [0392-is-subsequence](https://github.com/Rithika-Engineer/LeetCode-Problems/tree/main/0392-is-subsequence/) | Easy |
 | [0541-reverse-string-ii](https://github.com/Rithika-Engineer/LeetCode-Problems/tree/main/0541-reverse-string-ii/) | Easy |
 | [0557-reverse-words-in-a-string-iii](https://github.com/Rithika-Engineer/LeetCode-Problems/tree/main/0557-reverse-words-in-a-string-iii/) | Easy |
 | [0709-to-lower-case](https://github.com/Rithika-Engineer/LeetCode-Problems/tree/main/0709-to-lower-case/) | Easy |
@@ -152,6 +153,7 @@ Collection of LeetCode problem solutions implemented in Java with clear logic an
 | [0344-reverse-string](https://github.com/Rithika-Engineer/LeetCode-Problems/tree/main/0344-reverse-string/) | Easy |
 | [0345-reverse-vowels-of-a-string](https://github.com/Rithika-Engineer/LeetCode-Problems/tree/main/0345-reverse-vowels-of-a-string/) | Easy |
 | [0349-intersection-of-two-arrays](https://github.com/Rithika-Engineer/LeetCode-Problems/tree/main/0349-intersection-of-two-arrays/) | Easy |
+| [0392-is-subsequence](https://github.com/Rithika-Engineer/LeetCode-Problems/tree/main/0392-is-subsequence/) | Easy |
 | [0541-reverse-string-ii](https://github.com/Rithika-Engineer/LeetCode-Problems/tree/main/0541-reverse-string-ii/) | Easy |
 | [0557-reverse-words-in-a-string-iii](https://github.com/Rithika-Engineer/LeetCode-Problems/tree/main/0557-reverse-words-in-a-string-iii/) | Easy |
 ## String Matching
@@ -285,6 +287,7 @@ Collection of LeetCode problem solutions implemented in Java with clear logic an
 | [0022-generate-parentheses](https://github.com/Rithika-Engineer/LeetCode-Problems/tree/main/0022-generate-parentheses/) | Medium |
 | [0032-longest-valid-parentheses](https://github.com/Rithika-Engineer/LeetCode-Problems/tree/main/0032-longest-valid-parentheses/) | Hard |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/Rithika-Engineer/LeetCode-Problems/tree/main/0121-best-time-to-buy-and-sell-stock/) | Easy |
+| [0392-is-subsequence](https://github.com/Rithika-Engineer/LeetCode-Problems/tree/main/0392-is-subsequence/) | Easy |
 | [0416-partition-equal-subset-sum](https://github.com/Rithika-Engineer/LeetCode-Problems/tree/main/0416-partition-equal-subset-sum/) | Medium |
 | [0718-maximum-length-of-repeated-subarray](https://github.com/Rithika-Engineer/LeetCode-Problems/tree/main/0718-maximum-length-of-repeated-subarray/) | Medium |
 | [1143-longest-common-subsequence](https://github.com/Rithika-Engineer/LeetCode-Problems/tree/main/1143-longest-common-subsequence/) | Medium |
