@@ -55,6 +55,7 @@ Collection of LeetCode problem solutions implemented in Java with clear logic an
 | [0242-valid-anagram](https://github.com/Rithika-Engineer/LeetCode-Problems/tree/main/0242-valid-anagram/) | Easy |
 | [0268-missing-number](https://github.com/Rithika-Engineer/LeetCode-Problems/tree/main/0268-missing-number/) | Easy |
 | [0349-intersection-of-two-arrays](https://github.com/Rithika-Engineer/LeetCode-Problems/tree/main/0349-intersection-of-two-arrays/) | Easy |
+| [0383-ransom-note](https://github.com/Rithika-Engineer/LeetCode-Problems/tree/main/0383-ransom-note/) | Easy |
 | [0387-first-unique-character-in-a-string](https://github.com/Rithika-Engineer/LeetCode-Problems/tree/main/0387-first-unique-character-in-a-string/) | Easy |
 | [0594-longest-harmonious-subsequence](https://github.com/Rithika-Engineer/LeetCode-Problems/tree/main/0594-longest-harmonious-subsequence/) | Easy |
 | [1684-count-the-number-of-consistent-strings](https://github.com/Rithika-Engineer/LeetCode-Problems/tree/main/1684-count-the-number-of-consistent-strings/) | Easy |
@@ -80,6 +81,7 @@ Collection of LeetCode problem solutions implemented in Java with clear logic an
 | [0242-valid-anagram](https://github.com/Rithika-Engineer/LeetCode-Problems/tree/main/0242-valid-anagram/) | Easy |
 | [0344-reverse-string](https://github.com/Rithika-Engineer/LeetCode-Problems/tree/main/0344-reverse-string/) | Easy |
 | [0345-reverse-vowels-of-a-string](https://github.com/Rithika-Engineer/LeetCode-Problems/tree/main/0345-reverse-vowels-of-a-string/) | Easy |
+| [0383-ransom-note](https://github.com/Rithika-Engineer/LeetCode-Problems/tree/main/0383-ransom-note/) | Easy |
 | [0387-first-unique-character-in-a-string](https://github.com/Rithika-Engineer/LeetCode-Problems/tree/main/0387-first-unique-character-in-a-string/) | Easy |
 | [0392-is-subsequence](https://github.com/Rithika-Engineer/LeetCode-Problems/tree/main/0392-is-subsequence/) | Easy |
 | [0541-reverse-string-ii](https://github.com/Rithika-Engineer/LeetCode-Problems/tree/main/0541-reverse-string-ii/) | Easy |
@@ -277,6 +279,7 @@ Collection of LeetCode problem solutions implemented in Java with clear logic an
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0169-majority-element](https://github.com/Rithika-Engineer/LeetCode-Problems/tree/main/0169-majority-element/) | Easy |
+| [0383-ransom-note](https://github.com/Rithika-Engineer/LeetCode-Problems/tree/main/0383-ransom-note/) | Easy |
 | [0387-first-unique-character-in-a-string](https://github.com/Rithika-Engineer/LeetCode-Problems/tree/main/0387-first-unique-character-in-a-string/) | Easy |
 | [0594-longest-harmonious-subsequence](https://github.com/Rithika-Engineer/LeetCode-Problems/tree/main/0594-longest-harmonious-subsequence/) | Easy |
 | [1684-count-the-number-of-consistent-strings](https://github.com/Rithika-Engineer/LeetCode-Problems/tree/main/1684-count-the-number-of-consistent-strings/) | Easy |
